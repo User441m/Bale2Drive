@@ -1,0 +1,10 @@
+plugins { id 'com.android.application'; id 'com.chaquo.python' }
+android {
+  namespace 'ir.bale2drive'
+  compileSdk 34
+  defaultConfig {
+    applicationId 'ir.bale2drive'; minSdk 24; targetSdk 34; versionCode 1; versionName '0.1'
+    ndk { abiFilters 'arm64-v8a' }
+  }
+}
+chaquopy { defaultConfig { version '3.11'; pip { install 'cryptography==42.0.8' } } }
